@@ -1,0 +1,52 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+ENV/
+env.bak/
+venv.bak/
+
+# IDE files
+.vscode/
+.idea/
+
+# Dataset files (large generated files)
+data/input.txt
+data/train.bin
+data/val.bin
+
+# Ignore any model checkpoints unless specified
+# For this repo, we keep experiments/results/best_model.pt so it works out of the box,
+# but we ignore any other temporary models or checkpoints.
+# experiments/results/best_model.pt is NOT ignored
+# Any other .pt or .bin files in experiments can be ignored:
+experiments/results/*.pt
+!experiments/results/best_model.pt
